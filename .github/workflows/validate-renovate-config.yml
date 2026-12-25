@@ -9,7 +9,7 @@ jobs:
     permissions:
       contents: read
     container:
-      image: docker.io/renovate/renovate:45.35@sha256:463b89986ff96a1649e0c85ce9154c6f7398a9b7ee261cb3b3f112c492706a12
+      image: docker.io/renovate/renovate:45.42@sha256:23c6dcaff71270894d45ed58e37ee5445b23a9d235ec1e7f470319144b074a39
       options: --user 0:0
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
